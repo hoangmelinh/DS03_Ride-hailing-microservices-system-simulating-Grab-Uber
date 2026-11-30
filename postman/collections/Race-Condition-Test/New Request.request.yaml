@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:8082/api/v1/drivers/11111111-1111-1111-1111-111111111111/reserve
+method: POST
+headers:
+  Content-Type: application/json
+  Idempotency-Key: KEY-TRIP-A
+  X-Correlation-Id: c0000000-0000-0000-0000-00000000000a
+body:
+  type: json
+  content: '{"tripId": "aaaaaaaa-1111-1111-1111-aaaaaaaaaaaa", "ttlSeconds": 30}'
+order: 1000
